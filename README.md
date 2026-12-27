@@ -25,10 +25,10 @@
 ## 网站图鉴 · Website Atlas
 
 <a href="https://linjunwu985-alt.github.io/website-gallery/">
-  <img src="https://linjunwu985-alt.github.io/website-gallery/entry/website-atlas-entry.jpg?v=4" width="100%" alt="网站图鉴：HMI设计、设计规范和组件设计、游戏相关设计三个合集，共收录 12 个网站，点击即可实时预览。">
+  <img src="https://linjunwu985-alt.github.io/website-gallery/entry/website-atlas-entry.jpg?v=5" width="100%" alt="网站图鉴：HMI设计、设计规范和组件设计、游戏相关设计三个合集，共收录 14 个网站，点击即可实时预览。">
 </a>
 
-<p align="center"><sub>3 个合集 · 12 个网站 — HMI设计 · 设计规范和组件设计 · 游戏相关设计。</sub></p>
+<p align="center"><sub>3 个合集 · 14 个网站 — HMI设计 · 设计规范和组件设计 · 游戏相关设计。</sub></p>
 
 <p align="center">
   <a href="https://linjunwu985-alt.github.io/website-gallery/"><b>进入网站图鉴 ↗</b></a>
