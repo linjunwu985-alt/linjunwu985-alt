@@ -25,10 +25,10 @@
 ## 网站图鉴 · Website Atlas
 
 <a href="https://linjunwu985-alt.github.io/website-gallery/">
-  <img src="https://linjunwu985-alt.github.io/website-gallery/entry/website-atlas-entry.jpg?v=2" width="100%" alt="网站图鉴 · HMI设计：收录汽车官网图鉴与座舱图鉴 · HMI Visual Atlas 两个网站，点击卡片实时预览。">
+  <img src="https://linjunwu985-alt.github.io/website-gallery/entry/website-atlas-entry.jpg?v=3" width="100%" alt="网站图鉴：HMI设计与设计规范和组件设计两个合集，共收录 7 个网站，点击即可实时预览。">
 </a>
 
-<p align="center"><sub>HMI设计 · 2 个网站 — 汽车官网与智能座舱的 HMI 视觉、模式与交互研究。</sub></p>
+<p align="center"><sub>2 个合集 · 7 个网站 — HMI设计 · 设计规范和组件设计。</sub></p>
 
 <p align="center">
   <a href="https://linjunwu985-alt.github.io/website-gallery/"><b>进入网站图鉴 ↗</b></a>
