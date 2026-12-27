@@ -2,7 +2,7 @@
 
 # 网站图鉴 · Website Atlas
 
-**37 个静态网站 · 6 大分类**
+**38 个静态网站 · 6 大分类**
 
 设计研究 · 前端复刻 · 工具与图鉴 · 副业与经营 · 知识科普 · 作品集
 
@@ -10,7 +10,7 @@
 
 **[打开可视化网站图鉴](https://linjunwu985-alt.github.io/website-gallery/)**　·　**[查看全部网站](#设计研究)**　·　**[搜索所有仓库](https://github.com/linjunwu985-alt?tab=repositories)**
 
-<sub>收录 37 个公开可访问网站 · 100% 纯静态 · 无第三方追踪 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 38 个公开可访问网站 · 100% 纯静态 · 无第三方追踪 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -121,7 +121,12 @@
 <br><sub>Apple 风格设计参考图鉴，全球作品集研究与设计灵感库。</sub>
 <br><br><a href="https://linjunwu985-alt.github.io/design-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/design-atlas">查看仓库 ↗</a>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://linjunwu985-alt.github.io/spec-picks/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/spec-picks.jpg" width="100%" alt="规范精选 · Spec Picks 网站首页截图"></a>
+<br><strong>规范精选 · Spec Picks</strong> <sub>S · 旗舰</sub>
+<br><sub>从 614 份网站设计规范里挑出的可视化画册：六个基本功、二十屏精选与全量索引。</sub>
+<br><br><a href="https://linjunwu985-alt.github.io/spec-picks/">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/spec-picks">查看仓库 ↗</a>
+</td>
 </tr></table>
 
 ---
@@ -330,4 +335,4 @@
 
 ---
 
-<div align="center">网站截图反映采集时的首页，内容可能持续更新。<br><sub>本页展示 37 个公开可访问的静态网站，均为纯静态站点、无追踪；完整可视化导航见 <a href="https://linjunwu985-alt.github.io/website-gallery/">网站图鉴</a>。</sub></div>
+<div align="center">网站截图反映采集时的首页，内容可能持续更新。<br><sub>本页展示 38 个公开可访问的静态网站，均为纯静态站点、无追踪；完整可视化导航见 <a href="https://linjunwu985-alt.github.io/website-gallery/">网站图鉴</a>。</sub></div>
