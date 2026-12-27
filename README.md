@@ -8,7 +8,7 @@
 
 用首页截图与直达链接，找到一个值得打开的网站。
 
-**[打开可视化网站图鉴](https://linjunwu985-alt.github.io/website-gallery/)**　·　**[查看全部网站](#设计研究)**　·　**[搜索所有仓库](https://github.com/linjunwu985-alt?tab=repositories)**
+**[打开可视化网站图鉴](https://linjunwu985-alt.github.io/website-gallery/?cat=design&v=20261228)**　·　**[查看全部网站](#设计研究)**　·　**[搜索所有仓库](https://github.com/linjunwu985-alt?tab=repositories)**
 
 <sub>收录 37 个公开可访问网站 · 100% 纯静态 · 无第三方追踪 · 截图采集于 2026 年 12 月</sub>
 
@@ -101,10 +101,10 @@
 
 <table><tr>
 <td width="50%" valign="top">
-<a href="https://linjunwu985-alt.github.io/game-interaction-atlas/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/game-interaction-atlas.jpg?v=20261227" width="100%" alt="游戏交互技能图鉴 网站首页截图"></a>
+<a href="https://linjunwu985-alt.github.io/game-interaction-atlas/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/game-interaction-atlas.jpg?v=20261228" width="100%" alt="游戏交互技能图鉴 网站首页截图"></a>
 <br><strong>游戏交互技能图鉴</strong> <sub>S · 旗舰</sub>
 <br><sub>七门游戏设计手艺，一页一个重点：14 张原创矢量图解、21 份精选参考与可带走的验收清单。</sub>
-<br><br><a href="https://linjunwu985-alt.github.io/game-interaction-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/game-interaction-atlas">查看仓库 ↗</a>
+<br><br><a href="https://linjunwu985-alt.github.io/game-interaction-atlas/?v=20261228">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/game-interaction-atlas">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://linjunwu985-alt.github.io/indie-mechanic-table/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/indie-mechanic-table.jpg" width="100%" alt="机制周期表 网站首页截图"></a>
