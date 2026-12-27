@@ -24,14 +24,8 @@
 
 ## 网站图鉴 · Website Atlas
 
-<a href="https://linjunwu985-alt.github.io/website-gallery/">
-  <img src="https://linjunwu985-alt.github.io/website-gallery/entry/website-atlas-entry.jpg?v=6" width="100%" alt="网站图鉴：HMI设计、设计规范和组件设计、游戏相关设计、赚钱和用户痛点发掘四个合集，共收录 26 个网站，点击即可实时预览。">
-</a>
+4 个合集 · 26 个网站：HMI设计、设计规范和组件设计、游戏相关设计、赚钱和用户痛点发掘。
 
-<p align="center"><sub>4 个合集 · 26 个网站 — HMI设计 · 设计规范和组件设计 · 游戏相关设计 · 赚钱和用户痛点发掘。</sub></p>
+一个界面只看一个合集，点击卡片就能实时预览真实网站首页。
 
-<p align="center">
-  <a href="https://linjunwu985-alt.github.io/website-gallery/"><b>进入网站图鉴 ↗</b></a>
-  　·　
-  <a href="https://github.com/linjunwu985-alt/website-gallery">查看源码</a>
-</p>
+[**进入网站图鉴 ↗**](https://linjunwu985-alt.github.io/website-gallery/)　·　[查看源码](https://github.com/linjunwu985-alt/website-gallery)
