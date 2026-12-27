@@ -101,9 +101,9 @@
 
 <table><tr>
 <td width="50%" valign="top">
-<a href="https://linjunwu985-alt.github.io/game-interaction-atlas/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/game-interaction-atlas.jpg" width="100%" alt="游戏交互设计知识库 网站首页截图"></a>
-<br><strong>游戏交互设计知识库</strong> <sub>S · 旗舰</sub>
-<br><sub>从玩家意图到系统反馈：交互实验、游戏案例与评审工具。</sub>
+<a href="https://linjunwu985-alt.github.io/game-interaction-atlas/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/game-interaction-atlas.jpg?v=20261227" width="100%" alt="游戏交互技能图鉴 网站首页截图"></a>
+<br><strong>游戏交互技能图鉴</strong> <sub>S · 旗舰</sub>
+<br><sub>七门游戏设计手艺，一页一个重点：14 张原创矢量图解、21 份精选参考与可带走的验收清单。</sub>
 <br><br><a href="https://linjunwu985-alt.github.io/game-interaction-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/game-interaction-atlas">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
