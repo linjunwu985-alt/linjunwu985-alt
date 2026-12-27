@@ -2,7 +2,7 @@
 
 # 网站图鉴 · Website Atlas
 
-**38 个静态网站 · 6 大分类**
+**37 个静态网站 · 6 大分类**
 
 设计研究 · 前端复刻 · 工具与图鉴 · 副业与经营 · 知识科普 · 作品集
 
@@ -10,7 +10,7 @@
 
 **[打开可视化网站图鉴](https://linjunwu985-alt.github.io/website-gallery/)**　·　**[查看全部网站](#设计研究)**　·　**[搜索所有仓库](https://github.com/linjunwu985-alt?tab=repositories)**
 
-<sub>收录 38 个公开可访问网站 · 100% 纯静态 · 无第三方追踪 · 截图采集于 2026 年 12 月</sub>
+<sub>收录 37 个公开可访问网站 · 100% 纯静态 · 无第三方追踪 · 截图采集于 2026 年 12 月</sub>
 
 </div>
 
@@ -179,12 +179,6 @@
 <br><sub>带缩略图、玩法说明与直达链接的 AI 制作 / 复刻游戏可视化目录，数据可回溯源码。</sub>
 <br><br><a href="https://linjunwu985-alt.github.io/ai-game-remakes-visual/">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/ai-game-remakes-visual">查看仓库 ↗</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://linjunwu985-alt.github.io/curated-atlas/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/curated-atlas.jpg" width="100%" alt="精品图鉴 · Curated Atlas 网站首页截图"></a>
-<br><strong>精品图鉴 · Curated Atlas</strong> <sub>S · 旗舰</sub>
-<br><sub>一屏一张图，聚合 37 个精品网站的真实首页截图，精简浏览与快速索引。</sub>
-<br><br><a href="https://linjunwu985-alt.github.io/curated-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/curated-atlas">查看仓库 ↗</a>
-</td>
 </tr></table>
 
 ---
@@ -336,4 +330,4 @@
 
 ---
 
-<div align="center">网站截图反映采集时的首页，内容可能持续更新。<br><sub>本页展示 38 个公开可访问的静态网站，均为纯静态站点、无追踪；完整可视化导航见 <a href="https://linjunwu985-alt.github.io/website-gallery/">网站图鉴</a>。</sub></div>
+<div align="center">网站截图反映采集时的首页，内容可能持续更新。<br><sub>本页展示 37 个公开可访问的静态网站，均为纯静态站点、无追踪；完整可视化导航见 <a href="https://linjunwu985-alt.github.io/website-gallery/">网站图鉴</a>。</sub></div>
