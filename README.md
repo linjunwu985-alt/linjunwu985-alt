@@ -32,7 +32,7 @@
 <br><br><a href="https://linjunwu985-alt.github.io/china-ev-sites-study/">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/china-ev-sites-study">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://linjunwu985-alt.github.io/design-spec-atlas/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/design-spec-atlas.jpg" width="100%" alt="规范精选 · Spec Picks 网站首页截图"></a>
+<a href="https://linjunwu985-alt.github.io/design-spec-atlas/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/design-spec-atlas.jpg?v=20261228" width="100%" alt="规范精选 · Spec Picks 网站首页截图"></a>
 <br><strong>规范精选 · Spec Picks</strong> <sub>S · 旗舰</sub>
 <br><sub>从 614 份网站设计规范里挑出的可视化画册：六个基本功、二十屏精选与全量索引。</sub>
 <br><br><a href="https://linjunwu985-alt.github.io/design-spec-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/design-spec-atlas">查看仓库 ↗</a>
