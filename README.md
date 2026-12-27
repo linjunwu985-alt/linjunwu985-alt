@@ -6,7 +6,7 @@
 
 把研究、工具与想法，做成可以打开的网站。
 
-[![打开网站图鉴](assets/btn-atlas.svg)](https://linjunwu985-alt.github.io/website-gallery/)　[![浏览全部仓库](assets/btn-repos.svg)](https://github.com/linjunwu985-alt?tab=repositories)
+[![打开网站图鉴](https://linjunwu985-alt.github.io/website-gallery/entry/btn-atlas.svg)](https://linjunwu985-alt.github.io/website-gallery/)　[![浏览全部仓库](https://linjunwu985-alt.github.io/website-gallery/entry/btn-repos.svg)](https://github.com/linjunwu985-alt?tab=repositories)
 
 </div>
 
@@ -25,7 +25,7 @@
 ## 网站图鉴 · Website Atlas
 
 <a href="https://linjunwu985-alt.github.io/website-gallery/">
-  <img src="assets/website-atlas-entry.jpg" width="100%" alt="网站图鉴 · Website Atlas：一个界面，只看一个合集。真实首页截图、合集切换、点击实时预览。">
+  <img src="https://linjunwu985-alt.github.io/website-gallery/entry/website-atlas-entry.jpg" width="100%" alt="网站图鉴 · Website Atlas：一个界面，只看一个合集。真实首页截图、合集切换、点击实时预览。">
 </a>
 
 <p align="center"><sub>一个界面，只看一个合集 — 真实首页截图 · 合集切换 · 点击实时预览。</sub></p>
