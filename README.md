@@ -116,7 +116,7 @@
 
 <table><tr>
 <td width="50%" valign="top">
-<a href="https://linjunwu985-alt.github.io/design-atlas/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/design-atlas.jpg" width="100%" alt="Design Atlas · 设计图鉴 网站首页截图"></a>
+<a href="https://linjunwu985-alt.github.io/design-atlas/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/design-atlas.jpg?v=20261227" width="100%" alt="Design Atlas · 设计图鉴 网站首页截图"></a>
 <br><strong>Design Atlas · 设计图鉴</strong> <sub>S · 旗舰</sub>
 <br><sub>一页一个的精品设计图鉴：143 页，聚合 100 个设计站点、40 个 GitHub 项目与 3 座馆中馆，配真实截图与原创示意图。</sub>
 <br><br><a href="https://linjunwu985-alt.github.io/design-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/design-atlas">查看仓库 ↗</a>
