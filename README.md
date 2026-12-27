@@ -41,9 +41,9 @@
 
 <table><tr>
 <td width="50%" valign="top">
-<a href="https://linjunwu985-alt.github.io/folio-atlas/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/folio-atlas.jpg" width="100%" alt="全球 3D 作品集图鉴 网站首页截图"></a>
-<br><strong>全球 3D 作品集图鉴</strong> <sub>S · 旗舰</sub>
-<br><sub>500 个 3D 作品集站点图鉴：技术栈识别、49 个可读源码项目与 36 条学习资源。</sub>
+<a href="https://linjunwu985-alt.github.io/folio-atlas/"><img src="https://linjunwu985-alt.github.io/website-gallery/shots/folio-atlas.jpg?v=20261227b" width="100%" alt="Folio Atlas · 3D 作品集技法图鉴 网站首页截图"></a>
+<br><strong>Folio Atlas · 3D 作品集技法图鉴</strong> <sub>S · 旗舰</sub>
+<br><sub>从 500 个 3D 作品集里精选 48 个画面，拆开 8 种核心技法：每种一页原创图解、交互实验室与真实案例。</sub>
 <br><br><a href="https://linjunwu985-alt.github.io/folio-atlas/">访问网站 ↗</a>　·　<a href="https://github.com/linjunwu985-alt/folio-atlas">查看仓库 ↗</a>
 </td>
 <td width="50%" valign="top">
